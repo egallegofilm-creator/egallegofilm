@@ -128,12 +128,12 @@
     }
   });
 
-  // 6. Contact Form Submission (FormSubmit -> egallegofilm@gmail.com)
+  // 6. Contact Form Submission (Web3Forms -> egallegofilm@gmail.com)
   const form = document.getElementById("contactForm");
   if (form) {
     const statusEl = document.getElementById("formStatus");
     const submitBtn = form.querySelector(".form-submit");
-    const inputs = form.querySelectorAll("input:not([type='hidden']), textarea");
+    const inputs = form.querySelectorAll("input:not([type='hidden']):not([type='checkbox']), textarea");
 
     inputs.forEach((input) => {
       input.addEventListener("input", () => {
@@ -175,8 +175,21 @@
       statusEl.className = "form-status";
 
       try {
-        const payload = Object.fromEntries(new FormData(form).entries());
-        const res = await fetch("https://formsubmit.co/ajax/egallegofilm@gmail.com", {
+        const raw = Object.fromEntries(new FormData(form).entries());
+        const payload = {
+          access_key: raw.access_key,
+          from_name: raw.from_name || "egallegofilm.com Portfolio",
+          subject: raw.subject && raw.subject.trim()
+            ? `Portfolio Inquiry: ${raw.subject.trim()}`
+            : "New Portfolio Inquiry — egallegofilm.com",
+          name: raw.name,
+          email: raw.email,
+          phone: raw.phone || "",
+          message: raw.message || "",
+          botcheck: "",
+        };
+
+        const res = await fetch("https://api.web3forms.com/submit", {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
@@ -185,13 +198,7 @@
           body: JSON.stringify(payload),
         });
         const data = await res.json().catch(() => ({}));
-        if (!res.ok) throw new Error(data.message || "Failed");
-
-        if (data.success === "false" && data.message && data.message.toLowerCase().includes("activat")) {
-          statusEl.textContent = "Almost ready! Please check egallegofilm@gmail.com to activate the form.";
-          statusEl.className = "form-status is-success";
-          return;
-        }
+        if (!res.ok || !data.success) throw new Error(data.message || "Failed");
 
         statusEl.textContent = "Message sent — I'll be in touch soon!";
         statusEl.className = "form-status is-success";
