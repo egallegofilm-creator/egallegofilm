@@ -48,10 +48,6 @@
       </nav>
 
       <div class="header-cta">
-        <span class="availability-pill">
-          <span class="status-dot" aria-hidden="true"></span>
-          Available
-        </span>
         <a href="#contact" class="btn-header">Say Hi</a>
       </div>
 
@@ -924,7 +920,11 @@
         </div>
         <div class="modal-top-actions">
           <a class="modal-ext" id="videoModalExt" href="#" target="_blank" rel="noreferrer noopener">Open on YouTube ↗</a>
-          <button class="modal-close" type="button" data-close-modal aria-label="Close video">&times;</button>
+          <button class="modal-close" type="button" data-close-modal aria-label="Close video">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+              <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </button>
         </div>
       </div>
       <div class="modal-player-wrap">
@@ -945,12 +945,24 @@
     <div class="modal-dialog modal-dialog--photo">
       <div class="modal-top">
         <span class="modal-tag" id="photoCounter">01 / 09</span>
-        <button class="modal-close" type="button" data-close-modal aria-label="Close photograph">&times;</button>
+        <button class="modal-close" type="button" data-close-modal aria-label="Close photograph">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </button>
       </div>
       <div class="photo-stage">
-        <button class="photo-nav photo-nav--prev" id="photoPrev" type="button" aria-label="Previous photo">&#8249;</button>
+        <button class="photo-nav photo-nav--prev" id="photoPrev" type="button" aria-label="Previous photo">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
         <img id="photoModalImg" src="" alt="" />
-        <button class="photo-nav photo-nav--next" id="photoNext" type="button" aria-label="Next photo">&#8250;</button>
+        <button class="photo-nav photo-nav--next" id="photoNext" type="button" aria-label="Next photo">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
       </div>
     </div>
   </div>
