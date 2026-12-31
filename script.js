@@ -175,12 +175,24 @@
       statusEl.className = "form-status";
 
       try {
+        const payload = Object.fromEntries(new FormData(form).entries());
         const res = await fetch("https://formsubmit.co/ajax/egallegofilm@gmail.com", {
           method: "POST",
-          headers: { Accept: "application/json" },
-          body: new FormData(form),
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+          },
+          body: JSON.stringify(payload),
         });
-        if (!res.ok) throw new Error("Failed");
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(data.message || "Failed");
+
+        if (data.success === "false" && data.message && data.message.toLowerCase().includes("activat")) {
+          statusEl.textContent = "Almost ready! Please check egallegofilm@gmail.com to activate the form.";
+          statusEl.className = "form-status is-success";
+          return;
+        }
+
         statusEl.textContent = "Message sent — I'll be in touch soon!";
         statusEl.className = "form-status is-success";
         form.reset();
