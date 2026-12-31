@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elisabet Gallego Rigol — Video Editor &amp; Videographer</title>
+  <meta
+    name="description"
+    content="Elisabet Gallego Rigol is a Barcelona-born filmmaker, video editor, and videographer based in the San Francisco Bay Area producing, filming, and editing stories for brands, startups, and non-profits."
+  />
+  <link rel="icon" href="./assets/images/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- STICKY GLASS HEADER -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Elisabet Gallego Home">
+        <svg class="brand-mark" viewBox="0 0 44 44" width="38" height="38" aria-hidden="true">
+          <path
+            d="M36.5 22A14.5 14.5 0 1 1 32.25 11.75"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linecap="round"
+          />
+          <line x1="25" y1="22" x2="36.5" y2="22" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+          <circle cx="22" cy="22" r="5.2" fill="none" stroke="currentColor" stroke-width="1.8" />
+          <circle cx="22" cy="22" r="2.8" fill="#D95B38" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">Elisabet Gallego</span>
+          <span class="brand-sub">Filmmaker</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#work">Work</a>
+        <a href="#social">Social</a>
+        <a href="#photography">Photography</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <div class="header-cta">
+        <span class="availability-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          Available
+        </span>
+        <a href="#contact" class="btn-header">Say Hi</a>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#work">Work</a>
+      <a href="#social">Social Media</a>
+      <a href="#photography">Photography</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- CINEMA EDITORIAL HERO -->
+    <section class="hero">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Barcelona → San Francisco Bay Area
+          </div>
+
+          <h1 class="hero-title">
+            Storytelling<br />
+            <em>through film.</em>
+          </h1>
+
+          <p class="hero-subtitle">
+            <strong>Video Editor &amp; Videographer</strong> crafting cinematic promos, documentary stories, motion graphics, and short-form content for brands, startups, and non-profits.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">
+              Explore Selected Work
+              <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+                <path d="M10 4v12m0 0l-4.5-4.5M10 16l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-ghost">Start a Project</a>
+          </div>
+
+          <div class="hero-clients">
+            <span class="mono-label">Selected Clients</span>
+            <p class="client-list">
+              KiwiCo <span>·</span> Macarena Restaurant <span>·</span> Rock the Bike <span>·</span> Etherdyne <span>·</span> BayREN <span>·</span> StopWaste <span>·</span> EB PREC
+            </p>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="viewfinder-card">
+            <span class="vf-corner vf-tl" aria-hidden="true"></span>
+            <span class="vf-corner vf-tr" aria-hidden="true"></span>
+            <span class="vf-corner vf-bl" aria-hidden="true"></span>
+            <span class="vf-corner vf-br" aria-hidden="true"></span>
+
+            <div class="vf-hud-top" aria-hidden="true">
+              <span class="vf-rec"><span class="rec-dot"></span>REC</span>
+              <span class="vf-meta">24 FPS · 4K</span>
+            </div>
+
+            <img
+              class="hero-portrait"
+              src="./assets/images/about-portrait.jpg"
+              alt="Elisabet Gallego Rigol filming with camera"
+              width="429"
+              height="400"
+            />
+
+            <div class="vf-hud-bottom">
+              <div>
+                <span class="vf-name">Elisabet Gallego Rigol</span>
+                <span class="vf-role">Video Editor · Videographer · Storyteller</span>
+              </div>
+              <span class="vf-loc">MOUNTAIN VIEW, CA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILTERABLE SELECTED WORK -->
+    <section id="work" class="section work-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">01 / Selected Work</span>
+            <h2 class="section-title">Featured <em>Projects</em></h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-pill is-active" type="button" role="tab" aria-selected="true" data-filter="all">
+              All <span class="pill-count">21</span>
+            </button>
+            <button class="filter-pill" type="button" role="tab" aria-selected="false" data-filter="promotional">
+              Promotional <span class="pill-count">10</span>
+            </button>
+            <button class="filter-pill" type="button" role="tab" aria-selected="false" data-filter="nonprofits">
+              Non-Profits <span class="pill-count">7</span>
+            </button>
+            <button class="filter-pill" type="button" role="tab" aria-selected="false" data-filter="music-events">
+              Music &amp; Events <span class="pill-count">4</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="work-grid" id="workGrid">
+          <!-- PROMOTIONAL & FEATURED MIX -->
+          <article class="work-card reveal" data-category="promotional">
+            <button
+              type="button"
+              class="work-media"
+              data-yt-id="yQXa3i_eYKo"
+              data-title="KiwiCo — Optical Magic"
+              data-credit="Video Editor"
+              data-tag="Promotional"
+              aria-label="Watch KiwiCo Optical Magic"
+            >
+              <img src="./assets/images/promo-10-kiwico-optical-magic.jpg" alt="KiwiCo Optical Magic" loading="lazy" />
+              <span class="card-tag">Promotional</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </button>
+            <div class="work-meta">
+              <h3 class="work-title">KiwiCo — Optical Magic</h3>
+              <p class="work-credit">Video Editor</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="promotional">
+            <button
+              type="button"
+              class="work-media"
+              data-yt-id="LD8F1Ch6SEc"
+              data-title="Macarena Restaurant"
+              data-credit="2nd Camera &amp; Video Editor"
+              data-tag="Promotional"
+              aria-label="Watch Macarena Restaurant"
+            >
+              <img src="./assets/images/promo-macarena.jpg" alt="Macarena Restaurant" loading="lazy" />
+              <span class="card-tag">Promotional</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </button>
+            <div class="work-meta">
+              <h3 class="work-title">Macarena Restaurant</h3>
+              <p class="work-credit">2nd Camera &amp; Video Editor</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="promotional">
+            <button
+              type="button"
+              class="work-media"
+              data-yt-id="kOGtQccv-as"
+              data-title="Rock the Bike"
+              data-credit="2nd Camera &amp; Video Editor"
+              data-tag="Promotional"
+              aria-label="Watch Rock the Bike"
+            >
+              <img src="./assets/images/promo-1-rock-the-bike.png" alt="Rock the Bike" loading="lazy" />
+              <span class="card-tag">Promotional</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </button>
+            <div class="work-meta">
+              <h3 class="work-title">Rock the Bike</h3>
+              <p class="work-credit">2nd Camera &amp; Video Editor</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="promotional">
+            <button
+              type="button"
+              class="work-media"
+              data-yt-id="GNgQ_uXJBwM"
+              data-title="Etherdyne Technologies"
+              data-credit="Camera &amp; Video Editor"
+              data-tag="Promotional"
+              aria-label="Watch Etherdyne Technologies"
+            >
+              <img src="./assets/images/promo-etherdyne.jpg" alt="Etherdyne Technologies" loading="lazy" />
+              <span class="card-tag">Promotional</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </button>
+            <div class="work-meta">
+              <h3 class="work-title">Etherdyne Technologies</h3>
+              <p class="work-credit">Camera &amp; Video Editor</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="nonprofits">
+            <button
+              type="button"
+              class="work-media"
+              data-yt-id="MfqyUKLU6wM"
+              data-title="EB PREC"
+              data-credit="Finishing Editor &amp; Motion Designer"
+              data-tag="Non-Profit"
+              aria-label="Watch EB PREC"
+            >
+              <img src="./assets/images/nonprofit-11-eb-prec.jpg" alt="EB PREC" loading="lazy" />
+              <span class="card-tag">Non-Profit</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </button>
+            <div class="work-meta">
+              <h3 class="work-title">EB PREC</h3>
+              <p class="work-credit">Finishing Editor &amp; Motion Designer</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="promotional">
+            <button
+              type="button"
+              class="work-media"
+              data-yt-id="Y5UmdlFmE-w"
+              data-title="Poured by Rose"
+              data-credit="Director, Camera &amp; Video Editor"
+              data-tag="Promotional"
+              aria-label="Watch Poured by Rose"
+            >
+              <img src="./assets/images/promo-4-poured-by-rose.png" alt="Poured by Rose" loading="lazy" />
+              <span class="card-tag">Promotional</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </button>
+            <div class="work-meta">
+              <h3 class="work-title">Poured by Rose</h3>
+              <p class="work-credit">Director, Camera &amp; Video Editor</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="promotional">
+            <button
+              type="button"
+              class="work-media"
+              data-yt-id="UytljRHMI5k"
+              data-title="&quot;To Mothers&quot;"
+              data-credit="Camera &amp; Video Editor"
+              data-tag="Promotional"
+              aria-label="Watch To Mothers"
+            >
+              <img src="./assets/images/promo-9-to-mothers.png" alt="To Mothers" loading="lazy" />
+              <span class="card-tag">Promotional</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </button>
+            <div class="work-meta">
+              <h3 class="work-title">&ldquo;To Mothers&rdquo;</h3>
+              <p class="work-credit">Camera &amp; Video Editor</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="promotional">
+            <button
+              type="button"
+              class="work-media"
+              data-yt-id="jQ5ZMR4aE-Y"
+              data-title="1OZ Coffee"
+              data-credit="Director, Camera &amp; Video Editor"
+              data-tag="Promotional"
+              aria-label="Watch 1OZ Coffee"
+            >
+              <img src="./assets/images/promo-6-1oz-coffee.png" alt="1OZ Coffee" loading="lazy" />
+              <span class="card-tag">Promotional</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </button>
+            <div class="work-meta">
+              <h3 class="work-title">1OZ Coffee</h3>
+              <p class="work-credit">Director, Camera &amp; Video Editor</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="promotional">
+            <button
+              type="button"
+              class="work-media"
+              data-yt-id="72ALI8Pe_AM"
+              data-title="Restaurant Telefèric"
+              data-credit="Director, Camera &amp; Video Editor"
+              data-tag="Promotional"
+              aria-label="Watch Restaurant Telefèric"
+            >
+              <img src="./assets/images/promo-2-teleferic.png" alt="Restaurant Telefèric" loading="lazy" />
+              <span class="card-tag">Promotional</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </button>
+            <div class="work-meta">
+              <h3 class="work-title">Restaurant Telefèric</h3>
+              <p class="work-credit">Director, Camera &amp; Video Editor</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="nonprofits">
+            <button
+              type="button"
+              class="work-media"
+              data-yt-id="3qS811tn5II"
+              data-title="BayREN"
+              data-credit="Video Editor &amp; Animator"
+              data-tag="Non-Profit"
+              aria-label="Watch BayREN"
+            >
+              <img src="./assets/images/nonprofit-10-bayren-animation.jpg" alt="BayREN" loading="lazy" />
+              <span class="card-tag">Non-Profit</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </button>
+            <div class="work-meta">
+              <h3 class="work-title">BayREN</h3>
+              <p class="work-credit">Video Editor &amp; Animator</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="nonprofits">
+            <button
+              type="button"
+              class="work-media"
+              data-yt-id="nZ8CD4YbD9w"
+              data-title="Indigenous Edibles"
+              data-credit="Director, Camera &amp; Video Editor"
+              data-tag="Non-Profit"
+              aria-label="Watch Indigenous Edibles"
+            >
+              <img src="./assets/images/nonprofit-5-indigenous-edibles.png" alt="Indigenous Edibles" loading="lazy" />
+              <span class="card-tag">Non-Profit</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </button>
+            <div class="work-meta">
+              <h3 class="work-title">Indigenous Edibles</h3>
+              <p class="work-credit">Director, Camera &amp; Video Editor</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="nonprofits">
+            <button
+              type="button"
+              class="work-media"
+              data-yt-id="7cEQW55xmFs"
+              data-title="StopWaste"
+              data-credit="Camera &amp; Video Editor"
+              data-tag="Non-Profit"
+              aria-label="Watch StopWaste"
+            >
+              <img src="./assets/images/nonprofit-1-stopwaste.png" alt="StopWaste" loading="lazy" />
+              <span class="card-tag">Non-Profit</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </button>
+            <div class="work-meta">
+              <h3 class="work-title">StopWaste</h3>
+              <p class="work-credit">Camera &amp; Video Editor</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="nonprofits">
+            <button
+              type="button"
+              class="work-media"
+              data-yt-id="YBEnyNhBNOg"
+              data-title="Re-X"
+              data-credit="Camera &amp; Video Editor"
+              data-tag="Non-Profit"
+              aria-label="Watch Re-X"
+            >
+              <img src="./assets/images/nonprofit-7-re-x.png" alt="Re-X" loading="lazy" />
+              <span class="card-tag">Non-Profit</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </button>
+            <div class="work-meta">
+              <h3 class="work-title">Re-X</h3>
+              <p class="work-credit">Camera &amp; Video Editor</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="nonprofits">
+            <button
+              type="button"
+              class="work-media"
+              data-yt-id="KStHZzdWc7E"
+              data-title="East Bay Green Home Tours"
+              data-credit="Camera &amp; Video Editor"
+              data-tag="Non-Profit"
+              aria-label="Watch East Bay Green Home Tours"
+            >
+              <img src="./assets/images/nonprofit-6-east-bay-green-home.png" alt="East Bay Green Home Tours" loading="lazy" />
+              <span class="card-tag">Non-Profit</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </button>
+            <div class="work-meta">
+              <h3 class="work-title">East Bay Green Home Tours</h3>
+              <p class="work-credit">Camera &amp; Video Editor</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="nonprofits">
+            <button
+              type="button"
+              class="work-media"
+              data-yt-id="6ETilQadqlk"
+              data-title="Ava Community Energy"
+              data-credit="2nd Camera &amp; Video Editor"
+              data-tag="Non-Profit"
+              aria-label="Watch Ava Community Energy"
+            >
+              <img src="./assets/images/nonprofit-8-ava-community.png" alt="Ava Community Energy" loading="lazy" />
+              <span class="card-tag">Non-Profit</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </button>
+            <div class="work-meta">
+              <h3 class="work-title">Ava Community Energy</h3>
+              <p class="work-credit">2nd Camera &amp; Video Editor</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="promotional">
+            <button
+              type="button"
+              class="work-media"
+              data-yt-id="gmxYqvvBT8w"
+              data-title="KiwiCo — Bionic Hand"
+              data-credit="Video Editor"
+              data-tag="Promotional"
+              aria-label="Watch KiwiCo Bionic Hand"
+            >
+              <img src="./assets/images/promo-3-kiwico.png" alt="KiwiCo Bionic Hand" loading="lazy" />
+              <span class="card-tag">Promotional</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </button>
+            <div class="work-meta">
+              <h3 class="work-title">KiwiCo — Bionic Hand</h3>
+              <p class="work-credit">Video Editor</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="promotional">
+            <a
+              class="work-media"
+              href="https://www.instagram.com/reel/CqJHDf8DkJv/"
+              target="_blank"
+              rel="noreferrer noopener"
+              aria-label="Open Hood to Higher Education on Instagram"
+            >
+              <img src="./assets/images/promo-7-hood-to-higher-ed.png" alt="Hood to Higher Education" loading="lazy" />
+              <span class="card-tag">Promotional · IG ↗</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </a>
+            <div class="work-meta">
+              <h3 class="work-title">Hood to Higher Education</h3>
+              <p class="work-credit">Video Editor</p>
+            </div>
+          </article>
+
+          <!-- MUSIC & EVENTS (3) -->
+          <article class="work-card reveal" data-category="music-events">
+            <button
+              type="button"
+              class="work-media"
+              data-yt-id="F5YUWzAK9IM"
+              data-title="Maisha Lani — Silk"
+              data-credit="Video Editor"
+              data-tag="Music &amp; Events"
+              aria-label="Watch Maisha Lani Silk"
+            >
+              <img src="./assets/images/other-4-maisha-lani.png" alt="Maisha Lani - Silk" loading="lazy" />
+              <span class="card-tag">Music &amp; Events</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </button>
+            <div class="work-meta">
+              <h3 class="work-title">Maisha Lani — Silk</h3>
+              <p class="work-credit">Video Editor</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="music-events">
+            <button
+              type="button"
+              class="work-media"
+              data-yt-id="QuTpWyY4WT0"
+              data-title="Immortal Femme Collective"
+              data-credit="Video Editor"
+              data-tag="Music &amp; Events"
+              aria-label="Watch Immortal Femme Collective"
+            >
+              <img src="./assets/images/other-1-immortal-femme.png" alt="Immortal Femme Collective" loading="lazy" />
+              <span class="card-tag">Music &amp; Events</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </button>
+            <div class="work-meta">
+              <h3 class="work-title">Immortal Femme Collective</h3>
+              <p class="work-credit">Video Editor</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="music-events">
+            <button
+              type="button"
+              class="work-media"
+              data-yt-id="5wPiu2A8zWQ"
+              data-title="Rock the Bike Event"
+              data-credit="Director, Camera &amp; Video Editor"
+              data-tag="Music &amp; Events"
+              aria-label="Watch Rock the Bike Event"
+            >
+              <img src="./assets/images/other-2-rock-the-bike-event.png" alt="Rock the Bike Event" loading="lazy" />
+              <span class="card-tag">Music &amp; Events</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </button>
+            <div class="work-meta">
+              <h3 class="work-title">Rock the Bike Event</h3>
+              <p class="work-credit">Director, Camera &amp; Video Editor</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="music-events">
+            <button
+              type="button"
+              class="work-media"
+              data-yt-id="E5nr1o_ocGc"
+              data-title="Food Funded"
+              data-credit="Photo &amp; Video Editor"
+              data-tag="Music &amp; Events"
+              aria-label="Watch Food Funded"
+            >
+              <img src="./assets/images/other-6-food-funded.png" alt="Food Funded" loading="lazy" />
+              <span class="card-tag">Music &amp; Events</span>
+              <span class="play-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"></polygon></svg>
+              </span>
+            </button>
+            <div class="work-meta">
+              <h3 class="work-title">Food Funded</h3>
+              <p class="work-credit">Photo &amp; Video Editor</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOCIAL MEDIA / SHORT-FORM VERTICAL REELS -->
+    <section id="social" class="section social-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">02 / Short-Form · 9:16 Vertical</span>
+            <h2 class="section-title">Social <em>Reels</em></h2>
+          </div>
+          <p class="section-desc">
+            Fast-paced vertical stories crafted for Instagram Reels and YouTube Shorts.
+          </p>
+        </div>
+
+        <div class="reels-grid">
+          <a class="reel-card reveal" href="https://www.instagram.com/reel/C6hrW_Xvpul/" target="_blank" rel="noreferrer noopener">
+            <img src="./assets/images/social-4-stephen-husted.png" alt="Stephen Husted" loading="lazy" />
+            <div class="reel-overlay">
+              <span class="reel-badge">REEL ↗</span>
+              <div class="reel-info">
+                <h3>Stephen Husted</h3>
+                <p>Camera &amp; Video Editor</p>
+              </div>
+            </div>
+          </a>
+
+          <a class="reel-card reveal" href="https://www.instagram.com/p/DOLm6xuknDy/" target="_blank" rel="noreferrer noopener">
+            <img src="./assets/images/social-3-bashga.png" alt="Bashga" loading="lazy" />
+            <div class="reel-overlay">
+              <span class="reel-badge">REEL ↗</span>
+              <div class="reel-info">
+                <h3>Bashga</h3>
+                <p>Camera &amp; Video Editor</p>
+              </div>
+            </div>
+          </a>
+
+          <a class="reel-card reveal" href="https://www.instagram.com/reels/DgaajBEOIE-/" target="_blank" rel="noreferrer noopener">
+            <img src="./assets/images/social-9-rocket-dog-rescue.jpg" alt="Rocket Dog Rescue" loading="lazy" />
+            <div class="reel-overlay">
+              <span class="reel-badge">REEL ↗</span>
+              <div class="reel-info">
+                <h3>Rocket Dog Rescue</h3>
+                <p>Camera &amp; Video Editor</p>
+              </div>
+            </div>
+          </a>
+
+          <a class="reel-card reveal" href="https://www.instagram.com/reel/DN_NoVyjm8w/" target="_blank" rel="noreferrer noopener">
+            <img src="./assets/images/social-10-lowrider-reel.jpg" alt="Lowrider Show" loading="lazy" />
+            <div class="reel-overlay">
+              <span class="reel-badge">REEL ↗</span>
+              <div class="reel-info">
+                <h3>Lowrider Show</h3>
+                <p>Camera &amp; Video Editor</p>
+              </div>
+            </div>
+          </a>
+
+          <a class="reel-card reveal" href="https://www.youtube.com/shorts/fqkYwYd9HQs" target="_blank" rel="noreferrer noopener">
+            <img src="./assets/images/social-2-kiwico.png" alt="KiwiCo" loading="lazy" />
+            <div class="reel-overlay">
+              <span class="reel-badge">SHORT ↗</span>
+              <div class="reel-info">
+                <h3>KiwiCo</h3>
+                <p>Camera &amp; Video Editor</p>
+              </div>
+            </div>
+          </a>
+
+          <a class="reel-card reveal" href="https://www.instagram.com/reel/C5684bmv-iQ/" target="_blank" rel="noreferrer noopener">
+            <img src="./assets/images/social-5-ava-community.jpg" alt="Ava Community Energy" loading="lazy" />
+            <div class="reel-overlay">
+              <span class="reel-badge">REEL ↗</span>
+              <div class="reel-info">
+                <h3>Ava Community Energy</h3>
+                <p>Camera &amp; Video Editor</p>
+              </div>
+            </div>
+          </a>
+
+          <a class="reel-card reveal" href="https://www.instagram.com/reel/C6ErGr8pqFO/" target="_blank" rel="noreferrer noopener">
+            <img src="./assets/images/social-7-stopwaste-2.png" alt="StopWaste" loading="lazy" />
+            <div class="reel-overlay">
+              <span class="reel-badge">REEL ↗</span>
+              <div class="reel-info">
+                <h3>StopWaste</h3>
+                <p>Camera &amp; Video Editor</p>
+              </div>
+            </div>
+          </a>
+
+          <a class="reel-card reveal" href="https://www.instagram.com/p/DbmIHa9h6qN/" target="_blank" rel="noreferrer noopener">
+            <img src="./assets/images/social-11-reel.jpg" alt="Marcus Festival 2026" loading="lazy" />
+            <div class="reel-overlay">
+              <span class="reel-badge">REEL ↗</span>
+              <div class="reel-info">
+                <h3>Marcus Festival 2026</h3>
+                <p>Camera &amp; Video Editor</p>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PHOTOGRAPHY WITH FULLSCREEN LIGHTBOX -->
+    <section id="photography" class="section photo-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">03 / Still Frames</span>
+            <h2 class="section-title">Selected <em>Photography</em></h2>
+          </div>
+          <p class="section-desc">
+            Click any photograph to view fullscreen.
+          </p>
+        </div>
+
+        <div class="photo-masonry" id="photoGallery">
+          <button type="button" class="photo-tile photo-tile--wide reveal" data-photo-index="0" aria-label="View photograph 1">
+            <img src="./assets/images/photo-1-left-top.jpg" alt="Street portrait photography" loading="lazy" />
+          </button>
+          <button type="button" class="photo-tile reveal" data-photo-index="1" aria-label="View photograph 2">
+            <img src="./assets/images/photo-6-right-dish.png" alt="Editorial culinary photography" loading="lazy" />
+          </button>
+          <button type="button" class="photo-tile photo-tile--tall reveal" data-photo-index="2" aria-label="View photograph 3">
+            <img src="./assets/images/photo-2-left-mid-a.jpg" alt="Japan black and white portrait" loading="lazy" />
+          </button>
+          <button type="button" class="photo-tile photo-tile--tall reveal" data-photo-index="3" aria-label="View photograph 4">
+            <img src="./assets/images/photo-3-left-mid-b.jpg" alt="Low-key studio portrait" loading="lazy" />
+          </button>
+          <button type="button" class="photo-tile reveal" data-photo-index="4" aria-label="View photograph 5">
+            <img src="./assets/images/photo-7-right-dresses.jpg" alt="Cultural celebration" loading="lazy" />
+          </button>
+          <button type="button" class="photo-tile reveal" data-photo-index="5" aria-label="View photograph 6">
+            <img src="./assets/images/photo-4-left-wine.jpg" alt="Hospitality dining moment" loading="lazy" />
+          </button>
+          <button type="button" class="photo-tile photo-tile--wide reveal" data-photo-index="6" aria-label="View photograph 7">
+            <img src="./assets/images/photo-12-wings.jpg" alt="Stage performer with colorful wings" loading="lazy" />
+          </button>
+          <button type="button" class="photo-tile photo-tile--tall reveal" data-photo-index="7" aria-label="View photograph 8">
+            <img src="./assets/images/photo-10-aerial-tree.jpg" alt="Night aerial dance performance" loading="lazy" />
+          </button>
+          <button type="button" class="photo-tile reveal" data-photo-index="8" aria-label="View photograph 9">
+            <img src="./assets/images/photo-13-maternity.jpg" alt="Golden hour maternity couple portrait" loading="lazy" />
+          </button>
+          <button type="button" class="photo-tile reveal" data-photo-index="9" aria-label="View photograph 10">
+            <img src="./assets/images/photo-8-right-family.jpg" alt="Framed family portrait" loading="lazy" />
+          </button>
+          <button type="button" class="photo-tile photo-tile--tall reveal" data-photo-index="10" aria-label="View photograph 11">
+            <img src="./assets/images/photo-11-dj.jpg" alt="Outdoor DJ portrait in golden light" loading="lazy" />
+          </button>
+          <button type="button" class="photo-tile photo-tile--tall reveal" data-photo-index="11" aria-label="View photograph 12">
+            <img src="./assets/images/photo-14-editorial-sunglasses.jpg" alt="Editorial portrait with sunglasses" loading="lazy" />
+          </button>
+          <button type="button" class="photo-tile reveal" data-photo-index="12" aria-label="View photograph 13">
+            <img src="./assets/images/photo-5-left-dancers.jpg" alt="Traditional dancers outdoors" loading="lazy" />
+          </button>
+          <button type="button" class="photo-tile reveal" data-photo-index="13" aria-label="View photograph 14">
+            <img src="./assets/images/photo-9-right-laundromat.jpg" alt="Editorial laundromat portrait" loading="lazy" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & CAPABILITIES -->
+    <section id="about" class="section about-section">
+      <div class="container about-grid">
+        <div class="about-intro reveal">
+          <span class="section-kicker">04 / About</span>
+          <h2 class="section-title">From Barcelona<br />to the <em>Bay Area.</em></h2>
+        </div>
+
+        <div class="about-body reveal">
+          <p class="about-lead">
+            I am a filmmaker born and raised in the beautiful city of Barcelona. I moved to California seven years ago where I work throughout the Bay Area producing, filming, and editing videos for a wide variety of clients.
+          </p>
+          <p class="about-text">
+            I am a storyteller and I love helping businesses and organizations tell their own stories through videos — from concept and on-set camera work to final cut, color, and motion graphics.
+          </p>
+
+          <div class="capabilities-grid">
+            <div class="cap-item">
+              <span class="cap-num">01</span>
+              <h3>Video Editing &amp; Finishing</h3>
+              <p>Narrative pacing, commercial cuts, documentary storytelling, and sound polish.</p>
+            </div>
+            <div class="cap-item">
+              <span class="cap-num">02</span>
+              <h3>Videography &amp; Directing</h3>
+              <p>Single &amp; multi-cam shoots, interviews, brand films, and live event coverage.</p>
+            </div>
+            <div class="cap-item">
+              <span class="cap-num">03</span>
+              <h3>Motion &amp; 2D Animation</h3>
+              <p>Clean titles, explainer animations, and visual graphics tailored to brand identity.</p>
+            </div>
+            <div class="cap-item">
+              <span class="cap-num">04</span>
+              <h3>Social &amp; Short-Form</h3>
+              <p>Scroll-stopping 9:16 Reels and Shorts built for high retention and impact.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-left reveal">
+          <span class="section-kicker">05 / Contact</span>
+          <h2 class="contact-title">Let&rsquo;s tell your<br /><em>next story.</em></h2>
+          <p class="contact-note">
+            Based in Mountain View, CA — working across the San Francisco Bay Area and remotely with clients everywhere.
+          </p>
+
+          <div class="contact-direct">
+            <a href="mailto:egallegofilm@gmail.com" class="email-link">egallegofilm@gmail.com</a>
+            <div class="social-links">
+              <a href="https://www.youtube.com/channel/UCtli4GYx-_4VSxCbw9ThJSg" target="_blank" rel="noreferrer noopener">YouTube ↗</a>
+              <a href="https://vimeo.com/user118493681" target="_blank" rel="noreferrer noopener">Vimeo ↗</a>
+              <a href="https://www.linkedin.com/in/elisabet-gallego-2b3b8558/?locale=en_US" target="_blank" rel="noreferrer noopener">LinkedIn ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-card reveal">
+          <form
+            id="contactForm"
+            class="contact-form"
+            action="https://formsubmit.co/egallegofilm@gmail.com"
+            method="POST"
+            novalidate
+          >
+            <input type="hidden" name="_subject" value="New Portfolio Inquiry — egallegofilm.com" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="text" name="_honey" style="display: none" tabindex="-1" autocomplete="off" />
+
+            <div class="field-row">
+              <label class="field">
+                <span>Name *</span>
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+              <label class="field">
+                <span>Email *</span>
+                <input type="email" name="email" placeholder="you@company.com" required />
+              </label>
+            </div>
+
+            <div class="field-row">
+              <label class="field">
+                <span>Phone Number</span>
+                <input type="tel" name="phone" placeholder="(optional)" />
+              </label>
+              <label class="field">
+                <span>Subject</span>
+                <input type="text" name="subject" placeholder="Promo, documentary, reels..." />
+              </label>
+            </div>
+
+            <label class="field">
+              <span>Tell me about your project</span>
+              <textarea name="message" rows="4" placeholder="Timeline, goals, ideas — anything you'd like to share."></textarea>
+            </label>
+
+            <div class="form-footer">
+              <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+              <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 Elisabet Gallego Rigol · Mountain View, CA</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- IN-PAGE CINEMA VIDEO LIGHTBOX -->
+  <div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-dialog--video">
+      <div class="modal-top">
+        <div>
+          <span class="modal-tag" id="videoModalTag"></span>
+          <h3 class="modal-title" id="videoModalTitle"></h3>
+          <p class="modal-credit" id="videoModalCredit"></p>
+        </div>
+        <div class="modal-top-actions">
+          <a class="modal-ext" id="videoModalExt" href="#" target="_blank" rel="noreferrer noopener">Open on YouTube ↗</a>
+          <button class="modal-close" type="button" data-close-modal aria-label="Close video">&times;</button>
+        </div>
+      </div>
+      <div class="modal-player-wrap">
+        <iframe
+          id="videoModalIframe"
+          src=""
+          title="Video Player"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- FULLSCREEN PHOTOGRAPHY LIGHTBOX -->
+  <div class="modal" id="photoModal" role="dialog" aria-modal="true" aria-label="Photograph Lightbox">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-dialog--photo">
+      <div class="modal-top">
+        <span class="modal-tag" id="photoCounter">01 / 09</span>
+        <button class="modal-close" type="button" data-close-modal aria-label="Close photograph">&times;</button>
+      </div>
+      <div class="photo-stage">
+        <button class="photo-nav photo-nav--prev" id="photoPrev" type="button" aria-label="Previous photo">&#8249;</button>
+        <img id="photoModalImg" src="" alt="" />
+        <button class="photo-nav photo-nav--next" id="photoNext" type="button" aria-label="Next photo">&#8250;</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
